@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: white;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 260px;
+  background: #0b0f14;
+  padding: 20px;
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo-section img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.logo-section h2 {
+  font-size: 18px;
+}
+
+.logo-section p {
+  color: red;
+  font-size: 14px;
+}
+
+.links h3 {
+  margin: 20px 0 10px;
+}
+
+.links ul {
+  list-style: none;
+}
+
+.links li {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+
+
+/* Main */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #141b22;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.topbar input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #1e2630;
+  color: white;
+}
+
+.auth-buttons .btn {
+  background: red;
+  border: none;
+  padding: 8px 16px;
+  margin-left: 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Banner */
+.banner {
+  background: #f5a623;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  color: black;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu-title {
+  margin-bottom: 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #1c232c;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.card p {
+  color: #ccc;
+}
+
+.add-btn {
+  background: #2e3642;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  float: right;
+  cursor: pointer;
+}
